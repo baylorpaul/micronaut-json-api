@@ -1,3 +1,8 @@
 
-rootProject.name = 'micronaut-json-api'
+
+
+
+
+
+rootProject.name="micronaut-json-api"
 include('micronaut-json-api')
